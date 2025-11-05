@@ -1,0 +1,190 @@
+nav{
+    background: rgba(255, 255, 255, 0.2); /* translucent white */
+    backdrop-filter: blur(8px);           /* soft glass blur */
+    display: flex;
+    border-radius: 30px;                  /* rounded corners */
+    padding: 5px 5px;                   /* breathing room inside */
+    width: 90%;                           /* not full width */
+    margin: 10px auto;                    /* centers it horizontally */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1); /* soft shadow under */
+}
+
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+
+}
+nav ul li{
+    margin: 0 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 50px;
+}
+
+body {
+  background-color: #0b1720; /* deep navy blue */
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.03) 0,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 2px,
+    transparent 20px
+  );
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+.btn{
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-block;
+    text-decoration: none;      /* remove underline */
+    border: 1.5px solid white;    /* thin white border around it */
+    padding: 10px 20px;           /* space inside the border */
+    border-radius: 30px;          /* rounded edges */   
+}
+
+.btn:hover {
+  background-color: white;      /* fills the background */
+  color: #222;                  /* changes text to dark for contrast */
+}
+
+/* Highlight for active page */
+nav ul li a.active {
+  color: yellow;
+  
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #ffeb3b;                              /* yellowish hover */
+  transform: scale(1.05);                      /* slight pop effect */
+}
+
+/* Left text */
+.nav-left h3 {
+  color: white;
+  font-weight: 200;
+  font-family: 'Poppins', sans-serif;
+  margin-left: 20px;
+}
+
+/* Right side button */
+.btn-get-started {
+  background-color: #ffcc00;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  margin-right: 20px;
+}
+
+.hero-text h1{
+    align-items: center;
+    position: relative;
+    justify-content: left;
+    font-size: 72px;       /* makes it larger */
+    font-weight: 800;      /* extra bold */
+    line-height: 1;        /* tighter spacing between lines */
+    color: white;
+}
+
+.hero{
+    padding: 40px;
+}
+
+.divider {
+  opacity: 0.4;
+  margin-right: 65%;
+}
+
+/* Add this to create the side-by-side layout */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px; /* Space between text and image */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.image {
+  position: relative;       /* allows positioning elements inside */
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;  /* pushes image to the right */
+  align-items: center;
+}
+
+.image img {
+  width: 100%;          /* keep it within layout */
+  height: auto;
+  object-fit: contain; /* fits neatly inside the box */
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+/* STYLING THE BADGE CONTAINER */
+/* The floating badge container */
+.floating-badge {
+  position: absolute;
+  bottom: 0px;         /* move up from bottom */
+  right: 0px;          /* move left from right edge */
+  background-color: rgba(255, 255, 255, 0.1); /* white glassy look */
+  color: white;
+  padding: 15px 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;   /* Stack top and bottom vertically */
+  justify-content: space-between;
+  height: 70px;
+  width: 120px;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(3px); /* slight blur for effect */
+}
+
+/* Top row (5K + arrow) */
+.badge-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;                /* Space between 5K and arrow */
+}
+
+/* Number styling */
+.badge-number {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Arrow styling */
+.badge-arrow {
+  background-color: rgba(255, 204, 0, 0.95); /* yellow glassy look */
+  color: white;
+  font-size: 18px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* Bottom text */
+.campaigns {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;           /* keeps text in one line */
+  color:  rgba(255, 255, 255, 0.6); /* white glassy look */
+  margin-top: 5px;          /* space between rows */
+}
